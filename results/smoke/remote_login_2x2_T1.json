@@ -1,0 +1,104 @@
+{
+  "config": {
+    "m": 80,
+    "n": 40,
+    "k": 5,
+    "k_true": 5,
+    "pr": 2,
+    "pc": 2,
+    "processes": 4,
+    "dtype": "float64",
+    "tol": 1e-06,
+    "max_iter": 5,
+    "seed": 42,
+    "eps": 1e-08,
+    "error_chunk_rows": 2048,
+    "omp_num_threads": "1",
+    "openblas_num_threads": "1",
+    "mkl_num_threads": "1",
+    "slurm_job_id": null,
+    "slurm_nodeid": null,
+    "slurm_nodelist": null,
+    "slurm_job_num_nodes": null,
+    "slurm_ntasks": null,
+    "slurm_cpus_per_task": null,
+    "slurm_ntasks_per_node": null,
+    "experiment_label": "remote_login_2x2_T1",
+    "experiment_kind": "mpi_smoke",
+    "ntasks_per_socket": null
+  },
+  "result": {
+    "iterations": 5,
+    "total_time": 0.008765309999999998,
+    "time_per_iter": 0.0017530619999999997,
+    "generation_time": 0.06314597,
+    "final_error": 3.5954733766327407,
+    "error_rel": 0.046199229317039035,
+    "initial_norms": {
+      "norm_A": 77.82539730173964,
+      "norm_W": 11.931543781991024,
+      "norm_H": 7.988227087614153,
+      "sum_A": 4088.279607221484,
+      "sum_W": 210.98879289341858,
+      "sum_H": 98.30512331239879
+    },
+    "final_norms": {
+      "norm_A": 77.82539730173964,
+      "norm_W": 8.796750593956606,
+      "norm_H": 14.84469185257803,
+      "sum_A": 4088.279607221484,
+      "sum_W": 150.91495381754658,
+      "sum_H": 159.28672972540363
+    }
+  },
+  "profile": {
+    "gram_H": 0.004270195000000004,
+    "AH": 0.002132171000000002,
+    "solve_W": 0.0013343070000000068,
+    "gram_W": 0.0001744740000000078,
+    "ATW": 0.0001343649999999974,
+    "solve_H": 0.0003414170000000105,
+    "error": 0.0005446949999999978,
+    "iteration_total": 0.008739882000000004
+  },
+  "history": [
+    {
+      "iter": 1,
+      "error": 32.06469035528669,
+      "delta": null,
+      "time": 0.007733259000000006
+    },
+    {
+      "iter": 2,
+      "error": 11.569730423511496,
+      "delta": 0.6391753578370694,
+      "time": 0.00026613999999999804
+    },
+    {
+      "iter": 3,
+      "error": 6.721849923131456,
+      "delta": 0.4190141276350217,
+      "time": 0.0002473670000000122
+    },
+    {
+      "iter": 4,
+      "error": 4.738540878181972,
+      "delta": 0.2950540502435876,
+      "time": 0.00024343899999999807
+    },
+    {
+      "iter": 5,
+      "error": 3.5954733766327407,
+      "delta": 0.24122773886205032,
+      "time": 0.00024823499999999943
+    }
+  ],
+  "runtime": {
+    "python": "3.12.3",
+    "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "hostname": "kraken",
+    "numpy": "2.4.6",
+    "mpi4py_available": true
+  }
+}

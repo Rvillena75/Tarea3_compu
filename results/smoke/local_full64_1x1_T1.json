@@ -1,0 +1,104 @@
+{
+  "config": {
+    "m": 20000,
+    "n": 5000,
+    "k": 20,
+    "k_true": 20,
+    "pr": 1,
+    "pc": 1,
+    "processes": 1,
+    "dtype": "float64",
+    "tol": 0.0001,
+    "max_iter": 5,
+    "seed": 42,
+    "eps": 1e-08,
+    "error_chunk_rows": 2048,
+    "omp_num_threads": "1",
+    "openblas_num_threads": "1",
+    "mkl_num_threads": "1",
+    "slurm_job_id": null,
+    "slurm_nodeid": null,
+    "slurm_nodelist": null,
+    "slurm_job_num_nodes": null,
+    "slurm_ntasks": null,
+    "slurm_cpus_per_task": null,
+    "slurm_ntasks_per_node": null,
+    "experiment_label": "local_full64_1x1_T1",
+    "experiment_kind": "local_full64",
+    "ntasks_per_socket": null
+  },
+  "result": {
+    "iterations": 5,
+    "total_time": 3.932777953999903,
+    "time_per_iter": 0.7865555907999806,
+    "generation_time": 1.594230619999962,
+    "final_error": 2914.4998690771167,
+    "error_rel": 0.05715178540746019,
+    "initial_norms": {
+      "norm_A": 50995.779892060535,
+      "norm_W": 365.4043542946604,
+      "norm_H": 182.66525145862718,
+      "sum_A": 500322325.4412574,
+      "sum_W": 200217.68442267034,
+      "sum_H": 50038.09807033029
+    },
+    "final_norms": {
+      "norm_A": 50995.779892060535,
+      "norm_W": 26.388177254657023,
+      "norm_H": 13395.096761031853,
+      "sum_A": 500322325.4412574,
+      "sum_W": 11539.802090957135,
+      "sum_H": 1880512.8468128834
+    }
+  },
+  "profile": {
+    "gram_H": 0.0010030000003098394,
+    "AH": 0.8234126919994651,
+    "solve_W": 0.030175105999660445,
+    "gram_W": 0.0027465009998195455,
+    "ATW": 0.7907120789998316,
+    "solve_H": 0.007067002999747274,
+    "error": 2.2775575729999673,
+    "iteration_total": 3.932744753999941
+  },
+  "history": [
+    {
+      "iter": 1,
+      "error": 1810061.216211781,
+      "delta": null,
+      "time": 0.7666716960000031
+    },
+    {
+      "iter": 2,
+      "error": 17537.141537039406,
+      "delta": 0.9903112992091272,
+      "time": 0.7585390570000072
+    },
+    {
+      "iter": 3,
+      "error": 7424.456781668667,
+      "delta": 0.5766438466617946,
+      "time": 0.7606032559999676
+    },
+    {
+      "iter": 4,
+      "error": 4089.952616247393,
+      "delta": 0.4491243283487516,
+      "time": 0.848340381999833
+    },
+    {
+      "iter": 5,
+      "error": 2914.4998690771167,
+      "delta": 0.28740008930684774,
+      "time": 0.7985903630001303
+    }
+  ],
+  "runtime": {
+    "python": "3.12.3",
+    "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "hostname": "LAPTOP-H80NMMK8",
+    "numpy": "2.4.4",
+    "mpi4py_available": false
+  }
+}

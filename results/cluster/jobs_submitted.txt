@@ -1,0 +1,147 @@
+JobId=3092 JobName=nmf_smoke2
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:02:00 TimeMin=N/A
+   StartTime=2026-06-17T10:03:00 EndTime=2026-06-17T10:05:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=4 NumTasks=4 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --time=00:02:00 --job-name=nmf_smoke2 --nodes=1 --ntasks=4 --ntasks-per-node=4 --ntasks-per-socket=2 --cpus-per-task=1 --export=ALL,PR=2,PC=2,M=800,N=300,K=10,MAX_ITER=5,TOL=1e-4,EXPERIMENT_LABEL=smoke_2x2_T1,EXPERIMENT_KIND=smoke,NTASKS_PER_SOCKET=2 slurm/run_nmf_job.sbatch
+
+JobId=3093 JobName=nmf_c0_1x1_T1
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T10:03:00 EndTime=2026-06-17T10:18:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c0_1x1_T1 --nodes=1 --ntasks=1 --ntasks-per-node=1 --ntasks-per-socket=1 --cpus-per-task=1 --export=ALL,PR=1,PC=1,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c0_1x1_T1,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=1 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3094 JobName=nmf_c1_2x1_T1
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T10:05:00 EndTime=2026-06-17T10:20:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=2 NumTasks=2 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c1_2x1_T1 --nodes=1 --ntasks=2 --ntasks-per-node=2 --ntasks-per-socket=1 --cpus-per-task=1 --export=ALL,PR=2,PC=1,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c1_2x1_T1,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=1 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3095 JobName=nmf_c2_1x2_T1
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T10:18:00 EndTime=2026-06-17T10:33:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=2 NumTasks=2 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c2_1x2_T1 --nodes=1 --ntasks=2 --ntasks-per-node=2 --ntasks-per-socket=1 --cpus-per-task=1 --export=ALL,PR=1,PC=2,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c2_1x2_T1,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=1 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3096 JobName=nmf_c0_1x1_T2
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T10:20:00 EndTime=2026-06-17T10:35:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=2 NumTasks=1 CPUs/Task=2 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c0_1x1_T2 --nodes=1 --ntasks=1 --ntasks-per-node=1 --ntasks-per-socket=1 --cpus-per-task=2 --export=ALL,PR=1,PC=1,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c0_1x1_T2,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=1 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3097 JobName=nmf_c1_2x1_T2
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T10:33:00 EndTime=2026-06-17T10:48:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=4 NumTasks=2 CPUs/Task=2 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c1_2x1_T2 --nodes=1 --ntasks=2 --ntasks-per-node=2 --ntasks-per-socket=1 --cpus-per-task=2 --export=ALL,PR=2,PC=1,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c1_2x1_T2,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=1 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3098 JobName=nmf_c2_1x2_T2
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T10:35:00 EndTime=2026-06-17T10:50:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=4 NumTasks=2 CPUs/Task=2 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c2_1x2_T2 --nodes=1 --ntasks=2 --ntasks-per-node=2 --ntasks-per-socket=1 --cpus-per-task=2 --export=ALL,PR=1,PC=2,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c2_1x2_T2,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=1 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3099 JobName=nmf_c0_1x1_T4
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T10:48:00 EndTime=2026-06-17T11:03:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c0_1x1_T4 --nodes=1 --ntasks=1 --ntasks-per-node=1 --ntasks-per-socket=1 --cpus-per-task=4 --export=ALL,PR=1,PC=1,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c0_1x1_T4,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=1 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3100 JobName=nmf_c1_2x1_T4
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T10:50:00 EndTime=2026-06-17T11:05:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=8 NumTasks=2 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c1_2x1_T4 --nodes=1 --ntasks=2 --ntasks-per-node=2 --ntasks-per-socket=1 --cpus-per-task=4 --export=ALL,PR=2,PC=1,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c1_2x1_T4,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=1 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3101 JobName=nmf_c2_1x2_T4
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T11:03:00 EndTime=2026-06-17T11:18:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=8 NumTasks=2 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c2_1x2_T4 --nodes=1 --ntasks=2 --ntasks-per-node=2 --ntasks-per-socket=1 --cpus-per-task=4 --export=ALL,PR=1,PC=2,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c2_1x2_T4,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=1 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3102 JobName=nmf_c3_2x2_T1
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T11:05:00 EndTime=2026-06-17T11:20:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=4 NumTasks=4 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c3_2x2_T1 --nodes=1 --ntasks=4 --ntasks-per-node=4 --ntasks-per-socket=2 --cpus-per-task=1 --export=ALL,PR=2,PC=2,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c3_2x2_T1,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=2 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3103 JobName=nmf_c4_4x1_T1
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T11:18:00 EndTime=2026-06-17T11:33:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=4 NumTasks=4 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c4_4x1_T1 --nodes=1 --ntasks=4 --ntasks-per-node=4 --ntasks-per-socket=2 --cpus-per-task=1 --export=ALL,PR=4,PC=1,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c4_4x1_T1,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=2 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3104 JobName=nmf_c5_1x4_T1
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T11:20:00 EndTime=2026-06-17T11:35:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=4 NumTasks=4 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c5_1x4_T1 --nodes=1 --ntasks=4 --ntasks-per-node=4 --ntasks-per-socket=2 --cpus-per-task=1 --export=ALL,PR=1,PC=4,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c5_1x4_T1,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=2 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3105 JobName=nmf_c3_2x2_T2
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T11:33:00 EndTime=2026-06-17T11:48:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=8 NumTasks=4 CPUs/Task=2 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c3_2x2_T2 --nodes=1 --ntasks=4 --ntasks-per-node=4 --ntasks-per-socket=2 --cpus-per-task=2 --export=ALL,PR=2,PC=2,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c3_2x2_T2,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=2 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3106 JobName=nmf_c4_4x1_T2
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T11:35:00 EndTime=2026-06-17T11:50:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=8 NumTasks=4 CPUs/Task=2 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c4_4x1_T2 --nodes=1 --ntasks=4 --ntasks-per-node=4 --ntasks-per-socket=2 --cpus-per-task=2 --export=ALL,PR=4,PC=1,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c4_4x1_T2,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=2 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3107 JobName=nmf_c5_1x4_T2
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T11:48:00 EndTime=2026-06-17T12:03:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=8 NumTasks=4 CPUs/Task=2 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c5_1x4_T2 --nodes=1 --ntasks=4 --ntasks-per-node=4 --ntasks-per-socket=2 --cpus-per-task=2 --export=ALL,PR=1,PC=4,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c5_1x4_T2,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=2 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3108 JobName=nmf_c3_2x2_T4
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T12:03:00 EndTime=2026-06-17T12:18:00 Deadline=N/A
+   NumNodes=2-2 NumCPUs=16 NumTasks=4 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c3_2x2_T4 --nodes=2 --ntasks=4 --ntasks-per-node=2 --ntasks-per-socket=1 --cpus-per-task=4 --export=ALL,PR=2,PC=2,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c3_2x2_T4,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=1 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3109 JobName=nmf_c4_4x1_T4
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T12:18:00 EndTime=2026-06-17T12:33:00 Deadline=N/A
+   NumNodes=2-2 NumCPUs=16 NumTasks=4 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c4_4x1_T4 --nodes=2 --ntasks=4 --ntasks-per-node=2 --ntasks-per-socket=1 --cpus-per-task=4 --export=ALL,PR=4,PC=1,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c4_4x1_T4,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=1 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3110 JobName=nmf_c5_1x4_T4
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T12:33:00 EndTime=2026-06-17T12:48:00 Deadline=N/A
+   NumNodes=2-2 NumCPUs=16 NumTasks=4 CPUs/Task=4 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_c5_1x4_T4 --nodes=2 --ntasks=4 --ntasks-per-node=2 --ntasks-per-socket=1 --cpus-per-task=4 --export=ALL,PR=1,PC=4,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=c5_1x4_T4,EXPERIMENT_KIND=main_sweep,NTASKS_PER_SOCKET=1 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3111 JobName=nmf_cnuma_one_socket_per_rank_2x1_T2
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T12:48:00 EndTime=2026-06-17T13:03:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=4 NumTasks=2 CPUs/Task=2 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_cnuma_one_socket_per_rank_2x1_T2 --nodes=1 --ntasks=2 --ntasks-per-node=2 --ntasks-per-socket=1 --cpus-per-task=2 --export=ALL,PR=2,PC=1,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=cnuma_one_socket_per_rank_2x1_T2,EXPERIMENT_KIND=numa,NTASKS_PER_SOCKET=1 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+
+JobId=3112 JobName=nmf_cnuma_same_socket_2x1_T2
+   JobState=PENDING Reason=Priority Dependency=(null)
+   RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A
+   StartTime=2026-06-17T12:48:00 EndTime=2026-06-17T13:03:00 Deadline=N/A
+   NumNodes=1-1 NumCPUs=4 NumTasks=2 CPUs/Task=2 ReqB:S:C:T=0:0:*:*
+   SubmitLine=sbatch --job-name=nmf_cnuma_same_socket_2x1_T2 --nodes=1 --ntasks=2 --ntasks-per-node=2 --ntasks-per-socket=2 --cpus-per-task=2 --export=ALL,PR=2,PC=1,M=20000,N=5000,K=20,MAX_ITER=30,TOL=1e-4,SEED=42,DTYPE=float64,MPI_LAUNCHER=mpirun,EXPERIMENT_LABEL=cnuma_same_socket_2x1_T2,EXPERIMENT_KIND=numa,NTASKS_PER_SOCKET=2 /home/grupo40-iic3533/Tarea3/slurm/run_nmf_job.sbatch
+

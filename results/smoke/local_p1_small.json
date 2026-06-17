@@ -1,0 +1,79 @@
+{
+  "config": {
+    "m": 40,
+    "n": 25,
+    "k": 4,
+    "k_true": 4,
+    "pr": 1,
+    "pc": 1,
+    "processes": 1,
+    "dtype": "float32",
+    "tol": 1e-06,
+    "max_iter": 2,
+    "seed": 42,
+    "eps": 1e-08,
+    "error_chunk_rows": 2048,
+    "omp_num_threads": null,
+    "openblas_num_threads": null,
+    "mkl_num_threads": null,
+    "slurm_job_id": null,
+    "slurm_nodeid": null,
+    "slurm_nodelist": null
+  },
+  "result": {
+    "iterations": 2,
+    "total_time": 0.00035890000003746536,
+    "time_per_iter": 0.00017945000001873268,
+    "generation_time": 0.014364999000008538,
+    "final_error": 6.4850590025388835,
+    "error_rel": 0.18895099493932357,
+    "initial_norms": {
+      "norm_A": 34.321380549604314,
+      "norm_W": 7.472499629739422,
+      "norm_H": 5.677144972192066,
+      "sum_A": 993.9323312044144,
+      "sum_W": 84.11243923287839,
+      "sum_H": 49.225295186042786
+    },
+    "final_norms": {
+      "norm_A": 34.321380549604314,
+      "norm_W": 2.8964801832745675,
+      "norm_H": 44.42884575468137,
+      "sum_A": 993.9323312044144,
+      "sum_W": 24.92367891522008,
+      "sum_H": 287.1656854301691
+    }
+  },
+  "profile": {
+    "gram_H": 3.199999991920777e-05,
+    "AH": 1.539999993838137e-05,
+    "solve_W": 0.00012329999981375295,
+    "gram_W": 1.810000003388268e-05,
+    "ATW": 1.3299999864102574e-05,
+    "solve_H": 6.440000015572878e-05,
+    "error": 7.159999972827791e-05,
+    "iteration_total": 0.00034659999960240384
+  },
+  "history": [
+    {
+      "iter": 1,
+      "error": 99.88105900397612,
+      "delta": null,
+      "time": 0.0002212999997937004
+    },
+    {
+      "iter": 2,
+      "error": 6.4850590025388835,
+      "delta": 0.9350721841837828,
+      "time": 0.00012529999980870343
+    }
+  ],
+  "runtime": {
+    "python": "3.12.3",
+    "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "hostname": "LAPTOP-H80NMMK8",
+    "numpy": "2.4.4",
+    "mpi4py_available": false
+  }
+}
