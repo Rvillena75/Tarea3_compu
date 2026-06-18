@@ -14,6 +14,9 @@ TOL="${TOL:-1e-4}"
 SEED="${SEED:-42}"
 DTYPE="${DTYPE:-float64}"
 MPI_LAUNCHER="${MPI_LAUNCHER:-mpirun}"
+PARTITION="${PARTITION:-hpc-iic3533}"
+MULTI_NODE_PARTITION="${MULTI_NODE_PARTITION:-ialab}"
+SKIP_ONE_NODE_SWEEP="${SKIP_ONE_NODE_SWEEP:-0}"
 NODELIST_OPT=()
 
 if [ -n "${NODELIST:-}" ]; then
@@ -29,12 +32,18 @@ submit_case() {
   local ntasks_per_node="$6"
   local ntasks_per_socket="$7"
   local kind="${8:-main_sweep}"
+  local partition="$PARTITION"
+
+  if [ "$nodes" -gt 1 ]; then
+    partition="$MULTI_NODE_PARTITION"
+  fi
 
   local ntasks=$((pr * pc))
   local label="c${cfg}_${pr}x${pc}_T${t}"
 
   sbatch \
     --job-name="nmf_${label}" \
+    --partition="$partition" \
     --nodes="$nodes" \
     --ntasks="$ntasks" \
     --ntasks-per-node="$ntasks_per_node" \
@@ -45,18 +54,21 @@ submit_case() {
     "$JOB_SCRIPT"
 }
 
-# Main table from the statement.
-for t in 1 2 4; do
-  submit_case 0 1 1 "$t" 1 1 1
-  submit_case 1 2 1 "$t" 1 2 1
-  submit_case 2 1 2 "$t" 1 2 1
-done
+# Main table from the statement. This block can be skipped when resuming after
+# the first 15 submissions from an interrupted run.
+if [ "$SKIP_ONE_NODE_SWEEP" != "1" ]; then
+  for t in 1 2 4; do
+    submit_case 0 1 1 "$t" 1 1 1
+    submit_case 1 2 1 "$t" 1 2 1
+    submit_case 2 1 2 "$t" 1 2 1
+  done
 
-for t in 1 2; do
-  submit_case 3 2 2 "$t" 1 4 2
-  submit_case 4 4 1 "$t" 1 4 2
-  submit_case 5 1 4 "$t" 1 4 2
-done
+  for t in 1 2; do
+    submit_case 3 2 2 "$t" 1 4 2
+    submit_case 4 4 1 "$t" 1 4 2
+    submit_case 5 1 4 "$t" 1 4 2
+  done
+fi
 
 submit_case 3 2 2 4 2 2 1
 submit_case 4 4 1 4 2 2 1

@@ -67,13 +67,16 @@ local dentro de la tarea:
 
 ```bash
 cd ~/Tarea3
-python -m venv .venv
+python3 -m venv .venv
 .venv/bin/python -m pip install --upgrade pip wheel setuptools
 .venv/bin/python -m pip install numpy mpi4py matplotlib
 .venv/bin/python -c "import numpy, mpi4py, matplotlib; print('OK')"
 ```
 
 `slurm/run_nmf_job.sbatch` usa automaticamente `./.venv/bin/python` si existe.
+En Kraken se debe usar `mpirun`: el Open MPI de los nodos no tiene soporte PMI
+para iniciar procesos MPI mediante `srun`. El script tambien excluye `yodaxico`,
+porque ese nodo no expone `libmpi.so`.
 
 ## Prueba corta
 
@@ -116,12 +119,20 @@ cd ~/Tarea3
 bash slurm/submit_experiments.sh
 ```
 
+Los casos de dos nodos se envian a `ialab`, porque al excluir `yodaxico` la
+particion `hpc-iic3533` solo conserva un nodo utilizable. Si un envio anterior
+se detuvo despues de los primeros 15 casos, reanudar sin duplicarlos con:
+
+```bash
+SKIP_ONE_NODE_SWEEP=1 bash slurm/submit_experiments.sh
+```
+
 Parametros modificables sin editar archivos:
 
 ```bash
 MAX_ITER=20 TOL=1e-4 bash slurm/submit_experiments.sh
 NODELIST=ventress MAX_ITER=30 bash slurm/submit_experiments.sh
-MPI_LAUNCHER=srun bash slurm/submit_experiments.sh
+MPI_LAUNCHER=mpirun bash slurm/submit_experiments.sh
 DTYPE=float32 bash slurm/submit_experiments.sh
 ```
 
